@@ -1,1 +1,1 @@
-Welcome to the lcviz wiki!
+* [Release Procedure](https://github.com/spacetelescope/lcviz/wiki/Release-Procedure)
